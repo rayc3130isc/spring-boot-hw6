@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # HW 6 - Adding Database Persistence with Spring Data JPA
 
 This project demonstrates using Spring Data JPA to showcase database operations, and how to use them to manage tasks using a database rather than in memory.
