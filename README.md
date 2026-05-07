@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # HW 6 - Adding Database Persistence with Spring Data JPA
 
 This project demonstrates using Spring Data JPA to showcase database operations, and how to use them to manage tasks using a database rather than in memory.
@@ -43,3 +44,6 @@ SELECT * FROM TASKS;
 
 ## Video Submission Link
 > https://www.youtube.com/watch?v=cIUuWunn3CU
+=======
+# spring-boot-hw6
+>>>>>>> 3deb4427b24a58708879eb388c081dba75445f1c
